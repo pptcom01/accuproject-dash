@@ -1,0 +1,6 @@
+{
+  "name": "ระบบจัดการบัญชีและงบโครงการก่อสร้าง (BTC & Joint Ventures)",
+  "description": "ระบบจัดการบัญชีรายรับ-รายจ่ายบริษัท ระบบจัดการใบตั้งเบิกจ่าย (DBM) เชื่อมโยงโครงการ สรุปค่าใช้จ่ายโครงการก่อสร้าง แดชบอร์ด และ Todoist งานบัญชี",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
